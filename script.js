@@ -1,4 +1,4 @@
-const apiKey = "91f9f0e2069af3bd652838aabe3c605f";
+const apiKey = "11b7ab33200718243fc5c9156edd895e";
 
 const searchBtn = document.getElementById("searchBtn");
 const unitBtn = document.getElementById("unitBtn");
