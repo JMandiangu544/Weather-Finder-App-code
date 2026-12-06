@@ -1,4 +1,4 @@
-const apiKey = "YOUR_NEW_KEY_HERE";
+const apiKey = "91f9f0e2069af3bd652838aabe3c605f";
 
 const searchBtn = document.getElementById("searchBtn");
 const unitBtn = document.getElementById("unitBtn");
